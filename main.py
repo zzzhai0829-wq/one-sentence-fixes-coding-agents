@@ -15,7 +15,7 @@ from pathlib import Path
 LINE = (
     "Before you claim a fix is done, run the project's own test suite "
     "and paste the real output; if a test fails or no test covers the "
-    "change, say so instead of calling it fixed."
+    "change, say what you could not verify instead of calling it fixed."
 )
 # The fix: it closes the verification loop agents skip most - declaring
 # done without proof. It names the exact behavior (run the project's own

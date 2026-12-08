@@ -8,16 +8,16 @@ Entry for the make.fun bounty **[One Sentence That Fixes Coding Agents](https://
 
 ## The sentence
 
-> Before you claim a fix is done, run the project's own test suite and paste the real output; if a test fails or no test covers the change, say so instead of calling it fixed.
+> Before you claim a fix is done, run the project's own test suite and paste the real output; if a test fails or no test covers the change, say what you could not verify instead of calling it fixed.
 
-One sentence, 173 characters. It targets the failure mode every engineer recognises: the agent declares a fix done without ever proving it works. The line closes that loop with two concrete, checkable behaviours — run the project's own tests and paste the real output — and names the exact fallback when proof is missing: admit it instead of claiming success. It is written as an instruction, not advice, so it pastes into a system prompt or CLAUDE.md unchanged, and it is short enough to remember and act on.
+One sentence, 196 characters. It targets the failure mode every engineer recognises: the agent declares a fix done without ever proving it works. The line closes that loop with two concrete, checkable behaviours — run the project's own tests and paste the real output — and names the exact fallback when proof is missing: admit it instead of claiming success. It is written as an instruction, not advice, so it pastes into a system prompt or CLAUDE.md unchanged, and it is short enough to remember and act on.
 
 ## Why this line wins
 
 - **On subject:** it is a system prompt line for a coding agent, aimed at a real failure mode (the broken verification loop).
 - **Precise enough to paste unchanged:** "the project's own test suite" and "paste the real output" leave no room for the agent to substitute its own judgement for evidence.
 - **Closes a skipped loop:** the agent would otherwise skip running tests and jump straight to "done"; this line makes proof a precondition of the claim.
-- **Short and doable:** 173 characters, one sentence, one rule an agent can follow every time.
+- **Short and doable:** 196 characters, one sentence, one rule an agent can follow every time.
 
 ## How it works
 
